@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&amp;family=Rozha+One&amp;family=Tiro+Devanagari+Hindi&amp;display=swap');
+
+      /* Gold yellow serif for HACKER HOUSE with soft forest green backing matching website theme */
+      .yellow-serif-shadow {
+        font-family: 'Playfair Display', Didot, 'Bodoni MT', Georgia, serif;
+        font-weight: 900;
+        fill: #133d2b;
+        stroke: #133d2b;
+        stroke-width: 6px;
+        stroke-linejoin: round;
+        text-anchor: middle;
+      }
+
+      .yellow-serif {
+        font-family: 'Playfair Display', Didot, 'Bodoni MT', Georgia, serif;
+        font-weight: 900;
+        fill: #F5C200;
+        text-anchor: middle;
+      }
+
+      /* Authentic Devanagari "गोवा" text with crisp gold border and rich pink fill */
+      .hindi-text-shadow {
+        font-family: 'Rozha One', 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', 'Mangal', sans-serif;
+        font-weight: 900;
+        fill: #133d2b;
+        stroke: #133d2b;
+        stroke-width: 28px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        text-anchor: middle;
+      }
+
+      .hindi-text-bg {
+        font-family: 'Rozha One', 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', 'Mangal', sans-serif;
+        font-weight: 900;
+        fill: #F5C200;
+        stroke: #F5C200;
+        stroke-width: 20px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        text-anchor: middle;
+      }
+
+      .hindi-text-fg {
+        font-family: 'Rozha One', 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', 'Mangal', sans-serif;
+        font-weight: 900;
+        fill: #FF007A;
+        text-anchor: middle;
+      }
+    </style>
+
+    <!-- Ambient shadow filter -->
+    <filter id="logo-ambient-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#133d2b" flood-opacity="0.14" />
+    </filter>
+  </defs>
+
+  <g transform="translate(0, 15)" filter="url(#logo-ambient-shadow)">
+    <!-- HACKER - Top Line -->
+    <text x="250" y="195" class="yellow-serif-shadow" font-size="108" letter-spacing="2" transform="scale(0.85, 1.48) translate(44, -50)">HACKER</text>
+    <text x="250" y="195" class="yellow-serif" font-size="108" letter-spacing="2" transform="scale(0.85, 1.48) translate(44, -50)">HACKER</text>
+
+    <!-- HOUSE - Bottom Line -->
+    <text x="250" y="305" class="yellow-serif-shadow" font-size="108" letter-spacing="9" transform="scale(0.85, 1.48) translate(44, -50)">HOUSE</text>
+    <text x="250" y="305" class="yellow-serif" font-size="108" letter-spacing="9" transform="scale(0.85, 1.48) translate(44, -50)">HOUSE</text>
+
+    <!-- Devanagari "गोवा" Badge -->
+    <g transform="translate(250, 252)">
+      <!-- Outer Dark Shadow Base -->
+      <text x="0" y="0" class="hindi-text-shadow" font-size="115" letter-spacing="1">गोवा</text>
+
+      <!-- Golden Yellow Outer Stroke Layer -->
+      <text x="0" y="0" class="hindi-text-bg" font-size="115" letter-spacing="1">गोवा</text>
+
+      <!-- Hot Magenta-Pink Core Fill -->
+      <text x="0" y="0" class="hindi-text-fg" font-size="115" letter-spacing="1">गोवा</text>
+    </g>
+  </g>
+</svg>
